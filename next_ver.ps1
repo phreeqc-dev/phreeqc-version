@@ -1,4 +1,4 @@
-$VER = $(Invoke-WebRequest https://raw.githubusercontent.com/usgs-coupled/phreeqc-version/main/phreeqc-version.txt -UseBasicParsing).Content
+$VER = $(Invoke-WebRequest https://raw.githubusercontent.com/phreeqc-dev/phreeqc-version/main/phreeqc-version.txt -UseBasicParsing).Content
 $v = $VER -split "\."
 if ([string]::IsNullOrEmpty($v[1])) {
   # add v[1]
